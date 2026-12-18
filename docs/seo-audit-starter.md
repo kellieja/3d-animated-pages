@@ -131,3 +131,21 @@ Quick wins: items 2, 3 and 5 are a few lines of HTML each.
    - measure Core Web Vitals on the live URL.
 
 The starter is a byte-identical copy of the upstream template, so these fixes belong in each page built from it (`scenes/<name>/`), not in `scenes/starter/`.
+
+## Applied in `scenes/pavilion/` (2026-12-18)
+
+All the critical, high-impact and quick-win fixes above are applied in `scenes/pavilion/`:
+
+| Check | Starter | Pavilion |
+| --- | --- | --- |
+| Words a crawler sees (JavaScript off) | 11 | 533 in `<main>` |
+| `<h1>` / `<h2>` | 0 / 0 | 1 / 7 (question-style headings) |
+| Title | "Pavilion" | "Garden Pavilion: Interactive 3D Monopteros You Can Orbit" |
+| Meta description | generic | 155 characters, about the subject |
+| Open Graph / Twitter | none | 7 `og:` tags + `summary_large_image`, `og.jpg` 1200×630 |
+| JSON-LD | none | `WebPage` (parses) |
+| Loader text left in the page | yes | removed after the first frames |
+| Lighthouse accessibility | 100 | 100 |
+| Lighthouse SEO | 100 | 91: the canonical is `./`, and Lighthouse requires an absolute URL |
+
+Still to do once there is a domain: make the canonical and `og:image` absolute URLs (this brings Lighthouse SEO back to 100), and add `robots.txt`, `sitemap.xml`, `llms.txt`. Vendor three.js locally and measure Core Web Vitals on the live URL.
