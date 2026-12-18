@@ -55,6 +55,29 @@ Then ask Claude for what you want, for example:
 | `ai-seo` | Getting pages found and quoted by AI search (AEO/GEO), AI crawler access |
 | `schema` | JSON-LD structured data that matches the page |
 
+### Characters, UGC and generated video (paid services)
+
+These call paid generation APIs: varg.ai for the varg skills, bfl.ai for FLUX. Claude quotes the cost and waits for your yes before spending.
+
+| Skill | Use it for |
+|---|---|
+| `varg-character-design` | Designing a character: look, outfit, reference sheet |
+| `character-passport` | Locking a character's identity (face, voice, proportions) so every shot matches; face and voice checks |
+| `varg-consistent-characters` | Keeping the same character across many shots and scenes |
+| `ai-ugc-ad-video` | AI UGC ads: an AI creator holding and talking about your real product |
+| `product-video-hooks` | Opening hooks for product videos |
+| `varg-ad-variants` | Many variants of one ad (swapped hooks, text) |
+| `ad-creative-testing` | Planning which variants to test |
+| `ai-ad-compliance-check` | Checking an ad against platform and FTC rules before it runs |
+| `varg-video-editing`, `short-form-ffmpeg-cookbook` | Cutting, captioning and finishing short-form video |
+| `varg-ai` | The varg connection the skills above use: setup, rendering, models, pricing |
+| `flux-3-generate`, `flux-image-best-practices`, `flux-3-prompt-doctor` | FLUX images and better prompts |
+| `flux-3-video`, `flux-3-keyframes-continuation`, `flux-3-cinematic-inserts` | FLUX video, continuing a shot from keyframes, inserts |
+| `flux-3-product-ads`, `flux-3-audio-dialogue`, `flux-3-archival-formats` | Product ads, dialogue audio, archival looks |
+| `bfl-api` | The FLUX API itself |
+
+To use them, put your keys in `.env` (it's in `.gitignore`): `VARG_API_KEY` from varg.ai/dashboard/api, and your BFL key from dashboard.bfl.ai.
+
 ### Search visibility
 
 Search engines and AI crawlers can't read what's drawn in the canvas. Every page needs real HTML text alongside the scene. See `docs/seo-audit-starter.md` for the audit of the starter and the checklist.

@@ -7,3 +7,5 @@ node_modules/
 shots/
 *.mp4
 !scenes/**/*.mp4
+.env
+.env.*
