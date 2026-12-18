@@ -8,6 +8,7 @@
 |---|---|
 | `scenes/starter/` | A working three.js scene (a round pavilion on a lawn) with sky, soft shadows, ambient occlusion, bloom, light presets and camera vantages. Copy it to start a new page. |
 | `.claude/skills/` | Nine Claude Code skills for 3D and animated sites (see below). Claude picks them up automatically in this repo. |
+| `docs/` | Notes and audits, including the SEO audit of the starter. |
 | `.claude/skill-sources/` | Where the skills came from, the audit notes and their license. |
 
 ## Run the starter
@@ -49,6 +50,13 @@ Then ask Claude for what you want, for example:
 | `site-check` | Frame time, draw calls and screenshots across devices |
 | `frame-capture` | Frame-exact recording of a page |
 | `render-reel` | Render-pass product reels |
+| `seo-audit` | Technical, on-page and content SEO audits |
+| `ai-seo` | Getting pages found and quoted by AI search (AEO/GEO), AI crawler access |
+| `schema` | JSON-LD structured data that matches the page |
+
+### Search visibility
+
+Search engines and AI crawlers can't read what's drawn in the canvas. Every page needs real HTML text alongside the scene. See `docs/seo-audit-starter.md` for the audit of the starter and the checklist.
 
 ### Tools some skills need
 
