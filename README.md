@@ -7,7 +7,7 @@
 | Path | What it is |
 |---|---|
 | `scenes/starter/` | A working three.js scene (a round pavilion on a lawn) with sky, soft shadows, ambient occlusion, bloom, light presets and camera vantages. Copy it to start a new page. |
-| `.claude/skills/` | Nine Claude Code skills for 3D and animated sites (see below). Claude picks them up automatically in this repo. |
+| `.claude/skills/` | Twelve Claude Code skills: nine for 3D and animated sites, three for search visibility (see below). Claude picks them up automatically in this repo. |
 | `docs/` | Notes and audits, including the SEO audit of the starter. |
 | `.claude/skill-sources/` | Where the skills came from, the audit notes and their license. |
 
