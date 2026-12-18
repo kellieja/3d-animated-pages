@@ -7,7 +7,7 @@ Copied verbatim (byte-identical, no edits) from **Moh4696/open-3d-skills** at co
 
 Also copied verbatim from **coreyhaines31/marketingskills** at commit **90606af** (2026-12-17), MIT license (`marketingskills.LICENSE`):
 
-- `.claude/skills/<name>/` ← `skills/<name>/` for: ai-seo, seo-audit, schema, copywriting, copy-editing, social, cro, site-architecture, analytics, conversion-tracking, ab-testing, launch, emails, ad-creative, programmatic-seo
+- `.claude/skills/<name>/` ← `skills/<name>/` for: ai-seo, seo-audit, schema, copywriting, copy-editing, social, cro, site-architecture, analytics, conversion-tracking, ab-testing, launch, emails, ad-creative, programmatic-seo, pricing, offers, lead-magnets, signup, popups, competitors, customer-research, product-marketing, marketing-psychology, link-building
 
 Also copied verbatim from **vargHQ/skills** at commit **75f4575** (2026-12-17), MIT license (`varg-skills.LICENSE`):
 
@@ -23,7 +23,19 @@ And from **gitroomhq/postiz-agent** at commit **1a6b7c2** (2026-12-18), AGPL-3.0
 
 And from **anthropics/skills** at commit **c82f95b** (2026-12-04), Apache-2.0 (each skill keeps its own `LICENSE.txt`):
 
-- `.claude/skills/<name>/` ← `skills/<name>/` for: frontend-design, webapp-testing, skill-creator
+- `.claude/skills/<name>/` ← `skills/<name>/` for: frontend-design, webapp-testing, skill-creator, algorithmic-art, canvas-design
+
+And from **iart-ai/web-animation-skills** at commit **4aeef54** (2026-12-08), MIT (`web-animation-skills.LICENSE`):
+
+- `.claude/skills/<name>/` ← `skills/<name>/` for: 60fps-animation, accessible-animation, ascii-animation, glassmorphism, gsap-web, lottie-animation, micro-interaction, page-transition-animation, svg-animation
+
+And from **fatihaydost/brand-identity-skill** at commit **4639362** (2026-12-09), MIT (its own `LICENSE` inside the skill; third-party notices in `brand-identity.THIRD_PARTY_NOTICES.md`):
+
+- `.claude/skills/brand-identity/` ← `skills/brand-identity/`, plus the repo-root `requirements.txt` placed beside the skill (the layout its zip release uses, which `scripts/pydeps.py` looks for). That file is the only addition.
+
+Engineering skills, the same copies as in kellieja/New: from **obra/superpowers** @522986d (MIT, `obra-superpowers.LICENSE`): test-driven-development, systematic-debugging, verification-before-completion; from **addyosmani/agent-skills** @57d90c8 (MIT, `addyosmani-agent-skills.LICENSE`): security-and-hardening.
+
+**Remotion** (remotion-dev/skills @5aa7ec5): installed with Remotion's documented installer, not copied by hand: `npx skills add remotion-dev/skills -p -a claude-code -s '*' --copy`. The installer records the commit and hashes in `skills-lock.json` at the repo root. Skills: remotion-best-practices, remotion-captions, remotion-create, remotion-docs, remotion-elements, remotion-interactivity, remotion-license, remotion-maps, remotion-markup, remotion-multimedia, remotion-render, remotion-saas, remotion-studio, remotion-upgrade. The upstream repo has no license file. Remotion itself is free for individuals and organizations of up to 3 people; larger companies need a company license (remotion.dev/docs/license). Update with `npx skills update -p`.
 
 ## Audit at these commits (2026-12-18) (2026-12-18)
 
@@ -76,6 +88,24 @@ And from **anthropics/skills** at commit **c82f95b** (2026-12-04), Apache-2.0 (e
 - Official Anthropic skills. No hooks, no hidden Unicode.
 - `webapp-testing/scripts/with_server.py` starts the command you give it (your local server) and waits for its port on localhost. The examples drive Playwright locally.
 - `skill-creator` scripts run evaluations locally through the `claude` CLI; its review page loads fonts and SheetJS from public CDNs.
+
+### web-animation-skills
+
+- No hooks, no hidden Unicode, no instructions to conceal actions.
+- 5 small demo scripts. The examples load Google Fonts and an animation library from cdnjs.cloudflare.com. Nothing else is contacted.
+
+### brand-identity
+
+- No hooks, no instructions to conceal actions. Its SKILL.md treats text from a site as data, never instructions, and its tests include prompt-injection fixtures. The one hidden-character hit is a BOM being stripped in `tools/skillmeta.py`, which isn't copied.
+- `scripts/browserlib.py` drives a local Chrome over the DevTools protocol (localhost only) to read a site's colors and fonts.
+- `scripts/pydeps.py`: when the font tools first run, it re-runs them via `uv run --with-requirements requirements.txt`. That fetches fonttools, uharfbuzz and skia-pathops from PyPI into an isolated uv cache, never into your Python. It never installs uv itself. Without uv it prints the install lines.
+- Font tools read Google Fonts metadata from raw.githubusercontent.com/google/fonts and the Fontshare site.
+
+### Remotion
+
+- No hooks, no hidden Unicode, no instructions to conceal actions. The bundled `.ts`/`.tsx`/`.mjs` files are example components and a local path-prep script, with no network calls of their own.
+- Rendering runs locally (`npx remotion render`). The map techniques use MapTiler and Cesium, which need their own keys.
+- `remotion-license` can open Stripe Checkout through Remotion's MCP server, but its SKILL.md says to do so only when you agree to buy.
 
 ## Updating
 

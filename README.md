@@ -77,6 +77,28 @@ Then ask Claude for what you want, for example:
 | `ad-creative` | Ad hooks, headlines and angles; which to run and which to cut |
 | `social` | Writing organic posts for each platform (publish them with `postiz`) |
 | `skill-creator` | Making and testing your own skills |
+| `pricing`, `offers`, `lead-magnets` | Pricing pages, offers, and free resources that collect emails |
+| `signup`, `popups` | Sign-up flows and popups that convert without annoying people |
+| `competitors`, `customer-research`, `product-marketing`, `marketing-psychology` | Knowing the market, the customer and the message |
+| `link-building` | Earning links to the site (the SEO audit refers to it) |
+
+### Animation, brand and art
+
+| Skill | Use it for |
+|---|---|
+| `gsap-web`, `page-transition-animation`, `micro-interaction` | GSAP timelines and scroll effects, page transitions, small UI motion |
+| `svg-animation`, `lottie-animation`, `ascii-animation`, `glassmorphism` | SVG, Lottie, ASCII and glass effects |
+| `60fps-animation`, `accessible-animation` | Smooth frame rates, and motion that respects reduced-motion settings |
+| `brand-identity` | Logo, typography and color as one system, with a brand kit |
+| `algorithmic-art`, `canvas-design` | Generative art and poster-style graphics in code |
+
+### Video with code (Remotion)
+
+`remotion-create`, `remotion-render`, `remotion-best-practices`, `remotion-captions`, `remotion-studio` and nine more. These make videos from React code and render them on your machine, with no per-video credits. Remotion is free for individuals and organizations of up to 3 people; larger companies need a license. Installed with `npx skills add` (see `skills-lock.json`).
+
+### Engineering
+
+`test-driven-development`, `systematic-debugging`, `verification-before-completion`, `security-and-hardening`: write the test first, find root causes, prove it works before calling it done, and harden anything that takes input.
 
 ### Characters, UGC and generated video (paid services)
 
