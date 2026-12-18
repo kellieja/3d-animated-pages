@@ -17,6 +17,10 @@ And from **black-forest-labs/skills** at commit **8907d51** (2026-08-26), MIT li
 
 - `.claude/skills/<name>/` ← `skills/<name>/` for: bfl-api, flux-3-archival-formats, flux-3-audio-dialogue, flux-3-cinematic-inserts, flux-3-generate, flux-3-keyframes-continuation, flux-3-product-ads, flux-3-prompt-doctor, flux-3-video, flux-image-best-practices
 
+And from **gitroomhq/postiz-agent** at commit **1a6b7c2** (2026-12-18), AGPL-3.0 license (`postiz-agent.LICENSE`):
+
+- `.claude/skills/postiz/` ← `skills/postiz/` (identical to the repo's root `SKILL.md`)
+
 ## Audit at these commits (2026-12-18) (2026-12-18)
 
 - No hooks, no plugin manifest installed, no hidden or bidi Unicode in any text file.
@@ -49,6 +53,12 @@ And from **black-forest-labs/skills** at commit **8907d51** (2026-08-26), MIT li
 - Official skills from the model maker. No hooks, no hidden Unicode.
 - Network: `api.bfl.ai` (and its regional hosts) with your own key in an `x-key` header. The `references/code-examples` files are examples to copy, not run automatically. Generation is paid.
 - Not copied: the repo's `packages/build` tooling.
+
+### gitroomhq/postiz-agent (social posting)
+
+- One SKILL.md, no scripts, no hooks, no hidden Unicode. No instructions to conceal actions or override the user.
+- It drives the `postiz` CLI (`npm install -g postiz`), which talks to `api.postiz.com` or to your own server via `POSTIZ_API_URL`, using `POSTIZ_API_KEY` or an OAuth login saved in `~/.postiz/credentials.json`.
+- The skill itself doesn't require approval before publishing. `CLAUDE.md` adds that rule: draft first, publish or schedule only after an explicit yes.
 
 ## Updating
 

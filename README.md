@@ -76,7 +76,15 @@ These call paid generation APIs: varg.ai for the varg skills, bfl.ai for FLUX. C
 | `flux-3-product-ads`, `flux-3-audio-dialogue`, `flux-3-archival-formats` | Product ads, dialogue audio, archival looks |
 | `bfl-api` | The FLUX API itself |
 
-To use them, put your keys in `.env` (it's in `.gitignore`): `VARG_API_KEY` from varg.ai/dashboard/api, and your BFL key from dashboard.bfl.ai.
+### Social posting
+
+| Skill | Use it for |
+|---|---|
+| `postiz` | Scheduling and publishing posts (X, LinkedIn, Instagram, Facebook, TikTok, YouTube, Threads, Bluesky, Pinterest, Reddit and more) through Postiz |
+
+Postiz is open source: run it yourself for free or use postiz.com (paid). Install the CLI with `npm install -g postiz` and set `POSTIZ_API_KEY` (plus `POSTIZ_API_URL` if you host it yourself). Write the posts with your usual writing skills; Postiz publishes them. Nothing goes out without your yes.
+
+To use the generation skills, put your keys in `.env` (it's in `.gitignore`): `VARG_API_KEY` from varg.ai/dashboard/api, and your BFL key from dashboard.bfl.ai.
 
 ### Search visibility
 
