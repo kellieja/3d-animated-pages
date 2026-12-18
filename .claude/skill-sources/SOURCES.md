@@ -7,7 +7,7 @@ Copied verbatim (byte-identical, no edits) from **Moh4696/open-3d-skills** at co
 
 Also copied verbatim from **coreyhaines31/marketingskills** at commit **90606af** (2026-12-17), MIT license (`marketingskills.LICENSE`):
 
-- `.claude/skills/<name>/` ← `skills/<name>/` for: ai-seo, seo-audit, schema
+- `.claude/skills/<name>/` ← `skills/<name>/` for: ai-seo, seo-audit, schema, copywriting, copy-editing, social, cro, site-architecture, analytics, conversion-tracking, ab-testing, launch, emails, ad-creative, programmatic-seo
 
 Also copied verbatim from **vargHQ/skills** at commit **75f4575** (2026-12-17), MIT license (`varg-skills.LICENSE`):
 
@@ -20,6 +20,10 @@ And from **black-forest-labs/skills** at commit **8907d51** (2026-08-26), MIT li
 And from **gitroomhq/postiz-agent** at commit **1a6b7c2** (2026-12-18), AGPL-3.0 license (`postiz-agent.LICENSE`):
 
 - `.claude/skills/postiz/` ← `skills/postiz/` (identical to the repo's root `SKILL.md`)
+
+And from **anthropics/skills** at commit **c82f95b** (2026-12-04), Apache-2.0 (each skill keeps its own `LICENSE.txt`):
+
+- `.claude/skills/<name>/` ← `skills/<name>/` for: frontend-design, webapp-testing, skill-creator
 
 ## Audit at these commits (2026-12-18) (2026-12-18)
 
@@ -59,6 +63,19 @@ And from **gitroomhq/postiz-agent** at commit **1a6b7c2** (2026-12-18), AGPL-3.0
 - One SKILL.md, no scripts, no hooks, no hidden Unicode. No instructions to conceal actions or override the user.
 - It drives the `postiz` CLI (`npm install -g postiz`), which talks to `api.postiz.com` or to your own server via `POSTIZ_API_URL`, using `POSTIZ_API_KEY` or an OAuth login saved in `~/.postiz/credentials.json`.
 - The skill itself doesn't require approval before publishing. `CLAUDE.md` adds that rule: draft first, publish or schedule only after an explicit yes.
+
+### marketingskills (second batch, same commit 90606af)
+
+- No hooks, no hidden Unicode, no instructions to conceal actions.
+- Scripts (`cro/scripts/screen-counts.mjs`, `conversion-tracking/scripts/*.py`) make no network calls. The `conversion-tracking/assets/snippets/*.js` files are tracking snippets for you to paste into a site; nothing runs them.
+- `social` drafts posts and leaves publishing to you. Publishing goes through `postiz` under the approval rule in `CLAUDE.md`.
+- `ad-creative` lists paid generation and voice services as options. Using any of them needs your own account.
+
+### anthropics/skills (frontend-design, webapp-testing, skill-creator)
+
+- Official Anthropic skills. No hooks, no hidden Unicode.
+- `webapp-testing/scripts/with_server.py` starts the command you give it (your local server) and waits for its port on localhost. The examples drive Playwright locally.
+- `skill-creator` scripts run evaluations locally through the `claude` CLI; its review page loads fonts and SheetJS from public CDNs.
 
 ## Updating
 

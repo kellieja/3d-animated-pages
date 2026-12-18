@@ -55,6 +55,29 @@ Then ask Claude for what you want, for example:
 | `ai-seo` | Getting pages found and quoted by AI search (AEO/GEO), AI crawler access |
 | `schema` | JSON-LD structured data that matches the page |
 
+### Design, copy and testing
+
+| Skill | Use it for |
+|---|---|
+| `frontend-design` | Distinctive, intentional design for the HTML around each scene |
+| `webapp-testing` | Playwright tests that click through a page and check for errors |
+| `copywriting`, `copy-editing` | Writing and tightening page text (the text layer crawlers read) |
+| `cro` | Getting a page to convert |
+| `site-architecture` | Planning pages, navigation and internal links as the site grows |
+| `programmatic-seo` | Many pages from one template and a data set |
+
+### Launch, measurement and growth
+
+| Skill | Use it for |
+|---|---|
+| `launch` | Planning a launch and checking readiness |
+| `analytics`, `conversion-tracking` | Setting up and auditing analytics and ad conversion tracking |
+| `ab-testing` | Planning A/B tests and reading the results |
+| `emails` | Automated email sequences |
+| `ad-creative` | Ad hooks, headlines and angles; which to run and which to cut |
+| `social` | Writing organic posts for each platform (publish them with `postiz`) |
+| `skill-creator` | Making and testing your own skills |
+
 ### Characters, UGC and generated video (paid services)
 
 These call paid generation APIs: varg.ai for the varg skills, bfl.ai for FLUX. Claude quotes the cost and waits for your yes before spending.
