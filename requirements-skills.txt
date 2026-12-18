@@ -1,0 +1,5 @@
+# Python tools used by the skills' scripts (site-check, frame-capture, scroll-film, alpha-cutout, motion-assets, cursor-rig)
+playwright
+pillow
+numpy
+opencv-python-headless
